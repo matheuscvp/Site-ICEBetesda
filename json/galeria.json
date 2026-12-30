@@ -1,0 +1,45 @@
+{
+  "pasta": "https://1drv.ms/f/c/35ffd18b5f7ab8c2/IgBfE-CQc6LgRKYo2HVcJdHZAVBCGNI6nob6Nwb6rexr5II?e=okluPc",
+  "lista": [
+    {
+      "id": "35FFD18B5F7AB8C2!sef0815eaaf3a4ecaa1844cb4ddc55206",
+      "nome": "13-12-2026",
+      "criada": "2026-12-16T20:45:09Z",
+      "parentReference": {
+        "driveId": "35FFD18B5F7AB8C2"
+      },
+      "capa": "imagens/galeria/capa-35FFD18B5F7AB8C2-sef0815eaaf3a4ecaa1844cb4ddc55206.jpg",
+      "versao": "35FFD18B5F7AB8C2!s5e31b5caddcf4a15bde70fe199d5480d\"{5E31B5CA-DDCF-4A15-BDE7-0FE199D5480D},6\""
+    },
+    {
+      "id": "35FFD18B5F7AB8C2!sd8346c6408714074a168d753bcef8c67",
+      "nome": "20-12-2026",
+      "criada": "2026-12-28T18:55:45Z",
+      "parentReference": {
+        "driveId": "35FFD18B5F7AB8C2"
+      },
+      "capa": "imagens/galeria/capa-35FFD18B5F7AB8C2-sd8346c6408714074a168d753bcef8c67.jpg",
+      "versao": "35FFD18B5F7AB8C2!s4b428da803ce43df94552c27862eaa81\"{4B428DA8-03CE-43DF-9455-2C27862EAA81},6\""
+    },
+    {
+      "id": "35FFD18B5F7AB8C2!s090b3bccb84f420e82c79245d23043da",
+      "nome": "27-12-2026",
+      "criada": "2026-12-28T18:56:07Z",
+      "parentReference": {
+        "driveId": "35FFD18B5F7AB8C2"
+      },
+      "capa": "imagens/galeria/capa-35FFD18B5F7AB8C2-s090b3bccb84f420e82c79245d23043da.jpg",
+      "versao": "35FFD18B5F7AB8C2!s5bc1f06d7c24452fb94e67d348a1ab5f\"{5BC1F06D-7C24-452F-B94E-67D348A1AB5F},6\""
+    },
+    {
+      "id": "35FFD18B5F7AB8C2!s21f03476cef1415585d8db3cdbf6f928",
+      "nome": "29-11-2026",
+      "criada": "2026-12-01T18:30:16Z",
+      "parentReference": {
+        "driveId": "35FFD18B5F7AB8C2"
+      },
+      "capa": "imagens/galeria/capa-35FFD18B5F7AB8C2-s21f03476cef1415585d8db3cdbf6f928.jpg",
+      "versao": "35FFD18B5F7AB8C2!sed3c991b10a147c6941d0dce6d141097\"{ED3C991B-10A1-47C6-941D-0DCE6D141097},6\""
+    }
+  ]
+}

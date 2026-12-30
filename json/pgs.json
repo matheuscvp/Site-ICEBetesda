@@ -1,0 +1,103 @@
+{
+  "pgs": [
+    {
+      "publico": "Jovens (homens)",
+      "categoria": "Jovens",
+      "dia": "Segunda",
+      "hora": "20h",
+      "quinzenal": false,
+      "local": "Local a definir",
+      "lideres": "Pb. Felipe e Rafael Luiz"
+    },
+    {
+      "publico": "Jovens (mulheres)",
+      "categoria": "Jovens",
+      "dia": "Segunda",
+      "hora": "20h",
+      "quinzenal": false,
+      "local": "Local a definir",
+      "lideres": "Layanne e Ket"
+    },
+    {
+      "publico": "Famílias",
+      "categoria": "Famílias",
+      "dia": "Segunda",
+      "hora": "20h",
+      "quinzenal": false,
+      "local": "QR 320",
+      "lideres": "Sidney e Arlete"
+    },
+    {
+      "publico": "Jovens (mulheres)",
+      "categoria": "Jovens",
+      "dia": "Quarta",
+      "hora": "20h",
+      "quinzenal": false,
+      "local": "Na igreja",
+      "lideres": "Giovana e Ana Luiza"
+    },
+    {
+      "publico": "Adolescentes",
+      "categoria": "Adolescentes",
+      "dia": "Quarta",
+      "hora": "20h",
+      "quinzenal": false,
+      "local": "Na igreja",
+      "lideres": "Jeferson e Calebe"
+    },
+    {
+      "publico": "Homens",
+      "categoria": "Homens",
+      "dia": "Quarta",
+      "hora": "20h",
+      "quinzenal": false,
+      "local": "Na Igrejinha",
+      "lideres": "Eucimar e Chiquinho"
+    },
+    {
+      "publico": "Famílias",
+      "categoria": "Famílias",
+      "dia": "Quarta",
+      "hora": "20h",
+      "quinzenal": false,
+      "local": "QN 114",
+      "lideres": "Marcos e Wadja"
+    },
+    {
+      "publico": "Famílias",
+      "categoria": "Famílias",
+      "dia": "Quarta",
+      "hora": "20h",
+      "quinzenal": true,
+      "local": "Chácara 168",
+      "lideres": "Jorge e Helaine"
+    },
+    {
+      "publico": "Famílias",
+      "categoria": "Famílias",
+      "dia": "Quinta",
+      "hora": "20h",
+      "quinzenal": false,
+      "local": "QR 122",
+      "lideres": "Jessé e Svetlana"
+    },
+    {
+      "publico": "Famílias",
+      "categoria": "Famílias",
+      "dia": "Quinta",
+      "hora": "20h",
+      "quinzenal": true,
+      "local": "SMSE",
+      "lideres": "Wellington e Cleidiane"
+    },
+    {
+      "publico": "Jovens casais",
+      "categoria": "Jovens",
+      "dia": "",
+      "hora": "",
+      "quinzenal": false,
+      "local": "Local a definir",
+      "lideres": "Liderança a definir"
+    }
+  ]
+}

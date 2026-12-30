@@ -1,335 +1,110 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="css/Geral/base/nav-bar.css">
-    <link rel="stylesheet" type="text/css" href="css/Geral/loading.css">
-    <link rel="stylesheet" type="text/css" href="css/Geral/base/rodape.css">
-    <link rel="stylesheet" type="text/css" href="css/Index/contribuir.css">
-    <link rel="stylesheet" type="text/css" href="css/Index/cultos.css">
-    <link rel="stylesheet" type="text/css" href="css/Index/eventos.css">
-    <link rel="stylesheet" type="text/css" href="css/Index/pastores.css">
-    <link rel="stylesheet" type="text/css" href="css/Index/titulos.css">
-    <link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
-    <link href='https://fonts.googleapis.com/css?family=Roboto Condensed' rel='stylesheet'>
-    <link href='https://fonts.googleapis.com/css?family=PT Sans Narrow' rel='stylesheet'>
-    <link rel="icon" type="image/png" href="imagens/Icones/pomba_azul.png">
-    <title>Igreja Cristã Evangélica Betesda</title>
-    <meta name="description" content="Bem-vindo à Igreja Cristã Evangélica Betesda!">
-    <meta property="og:title" content="Igreja Cristã Evangélica Betesda">
-    <meta name="keywords" content="ICEB, ICE, Betesda">
-    <meta property="og:type" content="article">
-    <meta name="google-site-verification" content="48PqSGPePX9h3V-LdliPFvNxXoH_f38qSKQzugizLaI" />
-    <meta property="og:image" content="imagens/Fundos/FundoSobre.jpg">
-    <meta property="og:image:type" content="image/jpg">
-    <meta name="robots" content="index, follow">
-
-    
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Igreja Cristã Evangélica Betesda</title>
+  <meta name="description" content="Uma igreja bíblica, vibrante e acolhedora em Samambaia Sul, Brasília. Domingo às 9h30 e às 19h.">
+  <meta name="google-site-verification" content="48PqSGPePX9h3V-LdliPFvNxXoH_f38qSKQzugizLaI">
+  <meta name="theme-color" content="#02061a">
+  <meta property="og:title" content="Igreja Cristã Evangélica Betesda">
+  <meta property="og:description" content="Uma igreja bíblica, vibrante e acolhedora em Samambaia Sul, Brasília. Domingo às 9h30 e às 19h.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://www.icebetesda.com.br/imagens/site/mao-levantada.webp">
+  <link rel="icon" type="image/png" href="imagens/Icones/pomba_azul.png">
+  <link rel="preload" href="fontes/poppins-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
 </head>
-
-<body id="home">
-    <nav>
-        <div class="fundo-nav" id="nav-bar">
-            <video id="video" muted autoplay loop playsinline>
-                <source src="imagens/videos/video_comp.mp4" type="video/mp4">
-            </video>
-
-
-            <div class="nav_cor">
-                <ul id="navegação">
-                    <li><a class="logo" href="index.html"><img src="imagens/Logos/ICE/BRANCA_Betesda-Logotipo.png"></a>
-                    </li>
-                    <div class="opc">
-                        <li class="inicio nav" id="nav_sumindo"><a href="index.html">Ínicio</a></li>
-                        <li class="sobre nos nav" id="nav_sumindo"><a href="sobre_nos.html">Sobre nós</a></li>
-                        <li class="eventos nav" id="nav_sumindo"><a href="#pag_evento">Eventos</a></li>
-                        <li class="ministerio nav" id="nav_sumindo"><a href="ministerio.html">Ministérios</a></li>
-                        <li class="pg nav" id="nav_sumindo"><a href="pgs.html">Pg's</a></li>
-                        <li class="galeria nav" id="nav_sumindo"><a href="galeria.html">Galeria</a></li>
-                        <li class="colabore nav" id="nav_sumindo"><a href="colabore.html">Colabore</a></li>
-                    </div>
-                    <div class="red-div">
-                        <li class="inst-fcb  instagram" id="nav_sumindo"><a
-                                href="https://www.instagram.com/icebetesda/"><img
-                                    src="imagens/Logos/Gerais/logo_insta.png"></a></li>
-                        <li class="inst-fcb" id="nav_sumindo"><a href="https://www.facebook.com/icebetesda/"><img
-                                    src="imagens/Logos/Gerais/logo_face.png"></a></li>
-                        <li class="yout" id="nav_sumindo"><a href="https://www.youtube.com/@ICEBetesda/about"><img
-                                    src="imagens/Logos/Gerais/logo_yout.png"></a></li>
-                    </div>
-                </ul>
-
-
-                <div class="mobile_menu">
-                    <div class="line1"></div>
-                    <div class="line2"></div>
-                    <div class="line3"></div>
-                </div>
-
-            </div>
-
-            <div class="ret1"></div>
-            <div class="ret2"></div>
-            <div class="ret3"></div>
-            <div class="ret4"></div>
-            <div class="ret5"></div>
-
-            <div class="titulo-nav">
-                <span>BEM-VINDO A</span>
-                <h1>BETESDA</h1>
-            </div>
-
-        </div>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<div class="pagina">
+  <header class="topo">
+    <a class="logo" href="index.html"><img src="imagens/site/logo.webp" width="600" height="174" alt="Igreja Cristã Evangélica Betesda, página inicial"></a>
+    <button type="button" class="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="sobre_nos.html">Sobre</a></li>
+        <li><a href="programacao.html">Programação</a></li>
+        <li><a href="pgs.html">PGs</a></li>
+        <li><a href="ministerio.html">Ministérios</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="colabore.html">Contribua</a></li>
+      </ul>
+      <a class="btn" href="programacao.html">Planeje sua visita <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M1 6h12M8 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a>
     </nav>
+  </header>
 
-    <div class="home-text">
-        <p>
-            Bem-vindo à Igreja Cristã Evangélica Betesda!
-            <br><br>
-            Sinta-se em casa em nosso espaço de fé e amor.
-            <br>
-            Juntos, vamos crescer na presença de Deus e compartilhar o amor de Cristo.
-            <br><br>
-            Seja abençoado em nossa comunidade!
-            <br>
-            A Igreja Cristã Evangélica Betesda.
+  <main id="conteudo">
+<section class="linha c-capa hero inicio com-foto">
+<div class="card ciano marca"><h1 class="capa">Sinta-se em casa na Betesda</h1><p class="lead">Uma igreja bíblica, vibrante e acolhedora em Samambaia Sul. Venha nos conhecer neste domingo.</p><div class="acoes"><a class="btn escuro" href="programacao.html">Planeje sua visita <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M1 6h12M8 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a><a class="btn contorno" href="#mensagens">Assistir a uma mensagem <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M1 6h12M8 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a></div></div>
+<div class="foto"><img style="object-position:66% 50%" src="imagens/site/mao-levantada.webp" width="2048" height="1365" alt=""></div>
+</section>
+<section class="linha c3 horarios" aria-label="Horários e endereço">
+<div class="card branco horario"><h2 class="t2">9h30</h2><p class="t4" style="color:inherit">Escola Bíblica Dominical</p><p>Todo domingo de manhã</p></div>
+<div class="card laranja horario"><h2 class="t2">19h</h2><p class="t4">Culto de celebração</p><p>Todo domingo à noite</p></div>
+<a class="card horario" href="https://www.google.com/maps/search/?api=1&amp;query=Igreja+Crist%C3%A3+Evang%C3%A9lica+Betesda%2C+QS+122+Conjunto+9%2C+Samambaia+Sul%2C+Bras%C3%ADlia" target="_blank" rel="noopener"><h2 class="t2">QS 122</h2><p class="t4" style="color:#fff">Conjunto 9, Samambaia Sul</p><p>Brasília, DF</p><span class="seta"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 10.5l9-9M3 1.5h7.5V9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></a>
+</section>
+<section class="linha c-inv">
+<div class="foto faixa"><img style="object-position:50% 72%" src="imagens/site/criancas.webp" width="1120" height="1680" alt="Crianças da igreja cantando no palco" loading="lazy"></div>
+<div class="card branco"><h2 class="t2" style="margin-bottom:24px">Primeira vez por aqui?</h2>
+<div class="topico"><div><h3 class="t4">Escolha um horário</h3><p>Domingo às 9h30, na Escola Bíblica Dominical, ou às 19h, no culto de celebração.</p></div><a class="seta escura" href="programacao.html" aria-label="Escolha um horário"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 10.5l9-9M3 1.5h7.5V9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+<div class="topico"><div><h3 class="t4">Veja como chegar</h3><p>Estamos na QS 122, Conjunto 9, em Samambaia Sul.</p></div><a class="seta escura" href="https://www.google.com/maps/search/?api=1&amp;query=Igreja+Crist%C3%A3+Evang%C3%A9lica+Betesda%2C+QS+122+Conjunto+9%2C+Samambaia+Sul%2C+Bras%C3%ADlia" aria-label="Veja como chegar" target="_blank" rel="noopener"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 10.5l9-9M3 1.5h7.5V9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+<div class="topico"><div><h3 class="t4">Fale com a gente antes</h3><p>Tire suas dúvidas pelo (61) <span style="white-space:nowrap">3357-2973</span> ou por betesdaice@gmail.com.</p></div><a class="seta escura" href="mailto:betesdaice@gmail.com" aria-label="Fale com a gente antes"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 10.5l9-9M3 1.5h7.5V9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+<div class="topico"><div><h3 class="t4">Conheça um pequeno grupo</h3><p>Durante a semana, às 20h, nas casas e na igreja.</p></div><a class="seta escura" href="pgs.html" aria-label="Conheça um pequeno grupo"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 10.5l9-9M3 1.5h7.5V9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+</div></section>
+<section class="card" id="pgs">
+<div class="linha c2" style="align-items:end"><h2 class="t2">Encontre um PG perto de você</h2><p class="fraco">Os pequenos grupos se reúnem às 20h para estudar a Bíblia, fazer amigos e cuidar uns dos outros. É um bom lugar para levar quem ainda não conhece a igreja.</p></div>
+<div class="filtros pg-tabs so-mobile" role="group" aria-label="Dia da semana"><button type="button" data-dia="Segunda" aria-pressed="true">Segunda</button><button type="button" data-dia="Quarta" aria-pressed="false">Quarta</button><button type="button" data-dia="Quinta" aria-pressed="false">Quinta</button></div>
+<div class="pg-dias" id="pg-dias">
+<div class="pg-dia ativo" data-dia="Segunda"><h3 class="t3">Segunda</h3></div>
+<div class="pg-dia largo" data-dia="Quarta"><h3 class="t3">Quarta</h3></div>
+<div class="pg-dia" data-dia="Quinta"><h3 class="t3">Quinta</h3><div class="sub pg-ajuda so-desktop"><h4 class="t4">Não achou o seu?</h4><a href="mailto:betesdaice@gmail.com">Fale com a gente</a></div></div>
+</div>
+<div class="so-mobile" style="margin-top:20px"><a class="btn claro" href="mailto:betesdaice@gmail.com">Fale com a gente <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M1 6h12M8 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a></div>
+</section>
+<section class="card" id="mensagens">
+<div class="entre"><h2 class="t2">Assista às últimas mensagens</h2><a class="btn contorno inv so-desktop" href="https://www.youtube.com/@ICEBetesda" target="_blank" rel="noopener">Ver canal no YouTube <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M1 6h12M8 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a></div>
+<!-- UULF + id do canal = lista automática só com vídeos enviados, sem transmissões ao vivo -->
+<div class="videos" id="videos"><iframe id="video-recente" src="https://www.youtube-nocookie.com/embed/videoseries?list=UULFSnJHtVUsA5hfGujNESYp7g&amp;rel=0&amp;enablejsapi=1" title="Vídeo mais recente da Betesda" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<div class="so-mobile" style="margin-top:20px"><a class="btn contorno inv larga" href="https://www.youtube.com/@ICEBetesda" target="_blank" rel="noopener">Ver canal no YouTube <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M1 6h12M8 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a></div>
+</section>
+<section class="linha c-21">
+<div class="card ciano"><h2 class="t2" style="max-width:700px">Sirva em um dos 13 ministérios</h2><ul class="chips t4"><li>Comunicação</li><li>Recepção</li><li>Esportes</li><li>Educação</li><li>Homens</li><li>Mulheres</li><li>Missões</li><li>Casais</li><li>Philos</li><li>Philos Teen</li><li>Música</li><li>Segurança</li><li>Maturidade</li></ul><a class="btn claro larga" href="ministerio.html">Quero servir <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M1 6h12M8 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a></div>
+<div class="foto maos"><img style="object-position:62% 50%" src="imagens/site/maos.webp" width="1600" height="1067" alt="Pessoas com as mãos levantadas durante o louvor" loading="lazy"></div>
+</section>
+<section class="card branco">
+<div class="entre"><h2 class="t2">Em Samambaia desde 1990</h2><a class="btn contorno so-desktop" href="historia.html">Ler a história completa <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M1 6h12M8 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a></div>
+<ul class="historia" tabindex="0" aria-label="Linha do tempo">
+<li><img src="imagens/site/igrejinha.webp" width="1200" height="725" alt="Fachada da Igrejinha" loading="lazy"><h3 class="t3">1990</h3><p>Irmãos vindos da ICE Manancial começam a se reunir na Igrejinha. Em 1993, a congregação se torna uma igreja autônoma.</p></li>
+<li><img src="imagens/site/templo.webp" width="404" height="270" alt="Vista aérea do templo" loading="lazy"><h3 class="t3">2008</h3><p>Mudamos para um novo templo, construído com fé e com a ajuda de muita gente.</p></li>
+<li><img src="imagens/site/hoje.webp" width="1200" height="800" alt="Culto no espaço atual" loading="lazy"><h3 class="t3">2022</h3><p>Chegamos ao espaço atual, com mais lugar para receber todos.</p></li>
+</ul>
+<div class="so-mobile"><a class="btn contorno" href="historia.html">Ler a história completa <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M1 6h12M8 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a></div>
+</section>
+<section class="linha c3 pastores">
+<div class="card marca pastoreia"><h2 class="t2">Quem pastoreia a Betesda</h2><a class="btn contorno inv" href="meal.html">Conheça a liderança <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M1 6h12M8 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a></div>
+<div class="card ciano pastor"><h3 class="t3">Gilvane de Abreu</h3><p class="fraco">Na Betesda desde 2010. Foi missionário na África por quatro anos.</p><img src="imagens/site/pastor-gilvane.webp" width="500" height="500" alt="Pr. Gilvane de Abreu" loading="lazy"></div>
+<div class="card gelo pastor"><h3 class="t3">Tiago dos Santos</h3><p>Na Betesda desde 2013. É bacharel em Teologia pelo SETECEB.</p><img src="imagens/site/pastor-tiago.webp" width="500" height="500" alt="Pr. Tiago dos Santos" loading="lazy"></div>
+</section>
+<section class="linha c-21">
+<div class="card laranja contribua"><div><h2 class="t2">Contribua com a missão</h2><p class="lead">Seu dízimo e sua oferta fortalecem a comunidade e nos ajudam a alcançar mais pessoas.</p></div><div><p>Chave Pix (CNPJ)</p><p class="t3" style="margin-top:4px;white-space:nowrap">73.484.834/0001-93</p><div class="acoes"><button type="button" class="btn escuro" data-pix="73484834000193">Copiar chave Pix <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M1 6h12M8 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button><a class="btn contorno" href="colabore.html">Ver dados bancários <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M1 6h12M8 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a></div></div></div>
+<div class="card branco qr so-desktop"><img src="imagens/site/qrcode-pix.webp" width="1196" height="1280" alt="QR Code do Pix da igreja" loading="lazy"><p>Aponte a câmera do celular</p></div>
+</section>
+  </main>
 
-        </p>
+  <footer class="card rodape marca">
+    <h2 class="t1">Esperamos você no domingo</h2>
+    <div class="cols">
+      <div><h3 class="t4">Endereço</h3><ul><li>QS 122, Conjunto 9</li><li>Samambaia Sul, Brasília, DF</li></ul></div>
+      <div><h3 class="t4">Cultos de domingo</h3><ul><li>Escola Bíblica às 9h30</li><li>Celebração às 19h</li></ul></div>
+      <div><h3 class="t4">Contato</h3><ul><li><a href="tel:+556133572973">(61) 3357-2973</a></li><li><a href="mailto:betesdaice@gmail.com">betesdaice@gmail.com</a></li></ul></div>
+      <div><h3 class="t4">Igreja</h3><ul><li><a href="historia.html">Nossa história</a></li><li><a href="conficao.html">No que cremos</a></li><li><a href="meal.html">Liderança</a></li></ul></div>
+      <div><h3 class="t4">Redes</h3><ul><li><a href="https://www.instagram.com/icebetesda/">Instagram</a></li><li><a href="https://www.youtube.com/@ICEBetesda">YouTube</a></li><li><a href="https://www.facebook.com/icebetesda/">Facebook</a></li></ul></div>
     </div>
-
-    <section id="pag_evento">
-        <div class="fundo-eventos">
-            <div class="eventos-ima">
-                <h2>PRÓXIMOS<br>EVENTOS</h2>
-            </div>
-        </div>
-        <div id="carrosel">
-            <div class="galery">
-                <div class="container" id="eventos"></div>
-            </div>
-            <button class="prev-button control">&#10094;</button>
-            <button class="next-button control">&#10095;</button>
-        </div>
-    </section>
-
-    <div class="home-text2">
-        <p>
-            Samambaia
-            <br>
-            <span>Igreja Cristã Evangélica Betesda</span>
-            <br>
-            Seja abençoado em nosso site!
-        </p>
-    </div>
-    <section class="cultos-i">
-        <h2>Útimas mensagens</h2>
-        <div id="últimos-cultos" class="cultos-section">
-            <div class="cultos-online" id="cultos"></div>
-        </div>
-    </section>
-
-    <div class="contribuir">
-        <p>
-            <span>Ajude a Betesda</span>
-            <br>
-            Venha fazer parte da família Betesda e ajude a construir o nosso futuro.
-            <br>
-            Sua contribuição é essencial para fortalecer nossa comunidade e impactar vidas positivamente.
-            <br>
-            Juntos, podemos expandir nossa missão e alcançar ainda mais pessoas.
-            <br>
-        </p>
-        <button type="button"><a href="colabore.html">Contribuir</a></button>
-    </div>
-
-    <div id="pastores">
-        <h2>Pastores da Betesda</h2>
-        <div class="imag-p">
-            <figure>
-                <img src="imagens/Fotos/pastores/Pastro_gil2.png" alt="gil">
-                <figcaption>Gilvane de Abreu <br> <span>Pastor</span></figcaption>
-            </figure>
-            <figure>
-                <img src="imagens/Fotos/pastores/Pastor_t2.png" alt="tiago">
-                <figcaption>Tiago dos Santos <br> <span>Pastor</span></figcaption>
-            </figure>
-        </div>
-        <div class="redes">
-            <div class="gilvane">
-                <a href="https://www.instagram.com/gilvanedeabreu?igsh=NXpnNGZ4cWh6bDJl" target="_blank"><img
-                        src="imagens/Logos/Gerais/logo_insta.png"></a>
-                <a href="https://www.facebook.com/prgilvane" target="_blank"><img
-                        src="imagens/Logos/Gerais/logo_face.png"></a>
-            </div>
-            <div class="tiago">
-                <a href="https://www.instagram.com/tiagosantos08?igsh=djRsaDhhZTZta2tw" target="_blank"><img
-                        src="imagens/Logos/Gerais/logo_insta.png"></a>
-                <a href="https://www.facebook.com/tiago.dossantos.5621" target="_blank"><img
-                        src="imagens/Logos/Gerais/logo_face.png"></a>
-                <div>
-
-                </div>
-            </div>
-        </div>
-
-        <footer>
-            <div class="div_logo">
-                <h1><img src="imagens/Logos/ICE/BRANCA_Vertical Betesda Logotipo.png" class="logo_b"></h1>
-            </div>
-            <div class="localizacao">
-                <table>
-                    <tr>
-                        <td colspan="2" class="titulo">Localização</td>
-                        <img src="imagens/Icones/barra.png" class="barra">
-                    </tr>
-                    <tr class="endereco">
-                        <td><img src="imagens/Icones/localizacao branca.png" class="icon_local"></td>
-                        <td>
-                            <p>
-                                QS 122 Conjunto 9<br>
-                                Samambaia Sul, Brasília/DF</p>
-                        </td>
-                    </tr>
-                    <tr class="endereco">
-                        <td>&nbsp;</td>
-                    </tr>
-
-                </table>
-            </div>
-
-            <div class="contato">
-                <table>
-                    <tr>
-                        <td colspan="2" class="titulo">Contato</td>
-                        <img src="imagens/Icones/barra.png" class="barra">
-
-                    </tr>
-                    <tr class="numeros_pastores">
-                        <td><img src="imagens/Icones/telefone branco_.png" class="icon_tel"><br></img></td>
-                        <td>
-                            <p>(61)3357-2973<br>
-                        </td>
-                    </tr>
-                    <tr class="email">
-                        <td><img src="imagens/Icones/o-email branco.png" class="icon_email"></td>
-                        <td>
-                            <p>betesdaice@gmail.com</p>
-                        </td>
-                    </tr>
-                </table>
-            </div>
-
-            <div class="direitos">
-                <p>© 2023 - IGREJA CRISTÃ EVANGÉLICA BETESDA</p>
-            </div>
-        </footer>
+    <div class="fim"><img src="imagens/site/logo.webp" width="600" height="174" alt="" loading="lazy"><p>© 2026 Igreja Cristã Evangélica Betesda</p></div>
+  </footer>
+</div>
+<div class="aviso" role="status"></div>
+<script src="js/site.js" defer></script>
 </body>
-
-</html>
-<script src="js/menu_mobile.js"></script>
-<script src="js/muda_cor_nav.js"></script>
-<script src="js/animacao.js"></script>
-
-<script>
-    document.addEventListener("DOMContentLoaded", () => {
-        let divEventos = document.querySelector("#eventos");
-
-        fetch("json/dados.json")
-            .then(response => response.json())
-            .then(dados => {
-                dados.evento.forEach(evento => {
-                    divEventos.innerHTML +=
-                        `<div class="evento">
-                            <div class="div_img"><img src="${evento.img}" class="evento_img"></div>
-                            <div class="info_evento">
-                                ${evento.nome}<br>
-                                <span>${evento.data}</span>
-                            </div>
-                        </div>`;
-                });
-
-                const controls = document.querySelectorAll(".control");
-                let currentItem = 0;
-                const items = document.querySelectorAll(".evento");
-                const maxItems = items.length;
-
-                controls.forEach(control => {
-                    control.addEventListener("click", e => {
-                        e.preventDefault();
-                        e.stopPropagation();
-
-                        const isLeft = e.target.classList.contains("prev-button");
-
-                        if (isLeft) {
-                            currentItem -= 1;
-                            if (currentItem < 0) {
-                                currentItem = maxItems - 1;
-                            }
-                        } else {
-                            currentItem += 1;
-                            if (currentItem >= maxItems) {
-                                currentItem = 0;
-                            }
-                        }
-
-                        const container = document.querySelector(".galery");
-                        const itemWidth = items[currentItem].offsetWidth; // Largura do item
-                        const scrollAmount = currentItem * itemWidth; // Quantidade de rolagem necessária
-
-                        container.scrollLeft = scrollAmount; // Movendo o carrossel
-
-                        items.forEach(item => item.classList.remove("current-item"));
-                        items[currentItem].classList.add("current-item");
-                    });
-                });
-
-            });
-    });
-
-    let divCultos = document.querySelector
-        ("#cultos")
-
-    fetch("json/dadoscult.json").then((response) => {
-        response.json().then((dadoscult) => {
-            dadoscult.culto.map((culto) => {
-                divCultos.innerHTML +=
-                    `<div class="culto"> 
-                        <a href="${culto.link}"><div class="parte-preta"><div class="culto_img"><img src="${culto.img}" class="culto_img"></div></div>
-                        <div class="info_culto"> ${culto.titulo}<br><h5>${culto.info}</h5></div>
-                        </div></a>
-                        <br> 
-                    </div>`
-            })
-        })
-    })
-
-</script>
-
-<script>
-    var video = document.getElementById('video');
-    var videoLoaded = false;
-
-    video.addEventListener('play', function () {
-        console.log('Vídeo rodou com sucesso.');
-    });
-
-    video.addEventListener('loadedmetadata', function () {
-        console.log('Metadados do vídeo carregados com sucesso.');
-        videoLoaded = true;
-    });
-
-    video.addEventListener('error', function () {
-        console.log('Ocorreu um erro ao carregar ou reproduzir o vídeo.');
-        if (!videoLoaded) {
-            video.style.display = 'none'; // Esconde o vídeo se não tiver sido carregado corretamente
-        }
-    });
-</script>
-
-
-</body>
-
 </html>
