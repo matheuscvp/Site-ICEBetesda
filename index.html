@@ -64,8 +64,13 @@
 </section>
 <section class="card" id="mensagens">
 <div class="entre"><h2 class="t2">Assista às últimas mensagens</h2><a class="btn contorno inv so-desktop" href="https://www.youtube.com/@ICEBetesda" target="_blank" rel="noopener">Ver canal no YouTube <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M1 6h12M8 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a></div>
-<!-- UULF + id do canal = lista automática só com vídeos enviados, sem transmissões ao vivo -->
-<div class="videos" id="videos"><iframe id="video-recente" src="https://www.youtube-nocookie.com/embed/videoseries?list=UULFSnJHtVUsA5hfGujNESYp7g&amp;rel=0&amp;enablejsapi=1" title="Vídeo mais recente da Betesda" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<!-- Capas iniciais. js/site.js troca pelos vídeos mais novos da lista em data-lista:
+     UULF + id do canal = só vídeos enviados, sem transmissões ao vivo. Aceita também o id de uma playlist. -->
+<div class="videos" id="videos" data-lista="UULFSnJHtVUsA5hfGujNESYp7g">
+<a class="video" data-id="JRxMfWzJVUw" href="https://www.youtube.com/watch?v=JRxMfWzJVUw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi_webp/JRxMfWzJVUw/maxresdefault.webp" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 20 24" aria-hidden="true"><path d="M0 0l20 12L0 24z" fill="currentColor"/></svg></span><span class="info"><strong class="t3">Não dá para viver de aparência</strong><span>Pr. Gilvane de Abreu, Cl 2:16-23</span></span></a>
+<a class="video" data-id="6uzjflTYIOY" href="https://www.youtube.com/watch?v=6uzjflTYIOY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi_webp/6uzjflTYIOY/hqdefault.webp" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 20 24" aria-hidden="true"><path d="M0 0l20 12L0 24z" fill="currentColor"/></svg></span><span class="info"><strong class="t4">Enraizados em Cristo</strong><span>Pr. Tiago dos Santos, Cl 2:6-15</span></span></a>
+<a class="video" data-id="12uyzbJ63t0" href="https://www.youtube.com/watch?v=12uyzbJ63t0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi_webp/12uyzbJ63t0/hqdefault.webp" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 20 24" aria-hidden="true"><path d="M0 0l20 12L0 24z" fill="currentColor"/></svg></span><span class="info"><strong class="t4">Crescer é o objetivo</strong><span>Pr. Gilvane de Abreu, Cl 1:24-2:5</span></span></a>
+</div>
 <div class="so-mobile" style="margin-top:20px"><a class="btn contorno inv larga" href="https://www.youtube.com/@ICEBetesda" target="_blank" rel="noopener">Ver canal no YouTube <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M1 6h12M8 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a></div>
 </section>
 <section class="linha c-21">

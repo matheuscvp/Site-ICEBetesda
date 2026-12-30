@@ -86,30 +86,94 @@
     if (alvo) alvo.innerHTML = "<p>Não foi possível carregar os PGs agora. Fale com a gente pelo (61) 3357-2973.</p>";
   });
 
-  // Últimos vídeos: o player do YouTube informa a lista do canal, e os dois
-  // vídeos anteriores entram ao lado. Se falhar, fica só o mais recente.
-  const recente = $("#video-recente");
-  if (recente) new IntersectionObserver((entradas, obs) => {
-    if (!entradas[0].isIntersecting) return;
-    obs.disconnect();
-    window.onYouTubeIframeAPIReady = () => {
-      let pronto = false;
-      const completar = ({ target }) => {
-        const ids = target.getPlaylist?.();
-        if (pronto || !ids?.length) return;
-        pronto = true;
-        ids.slice(1, 3).forEach((id, i) => {
-          const f = recente.cloneNode();
-          f.removeAttribute("id");
-          f.title = `Vídeo anterior ${i + 1}`;
-          f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?rel=0`;
-          recente.parentNode.append(f);
-        });
-      };
-      new YT.Player(recente, { events: { onReady: completar, onStateChange: completar } });
+  // Últimos vídeos: capas leves; o player do YouTube só carrega no clique.
+  const videos = $("#videos");
+  if (videos) {
+    const cards = $$(".video", videos);
+    const capa = (id, nome) => `https://i.ytimg.com/vi_webp/${encodeURIComponent(id)}/${nome}.webp`;
+
+    // "Título | Pr.Fulano | Cl 2:16 | ICE Betesda | data" -> título e "Pr. Fulano, Cl 2:16"
+    const lerTitulo = texto => {
+      const [titulo, ...resto] = texto.split("|").map(t => t.trim().replace(/^Pr\.(?=\S)/, "Pr. "));
+      const extra = resto.filter(t => t && !/ICE Betesda|\d\/\d+\/\d/i.test(t)).slice(0, 2).join(", ");
+      return { titulo, extra };
     };
-    const s = document.createElement("script");
-    s.src = "https://www.youtube.com/iframe_api";
-    document.head.append(s);
-  }, { rootMargin: "600px" }).observe(recente);
+    const mostrar = lista => {
+      if ($("iframe", videos)) return; // alguém já está assistindo
+      lista.forEach((v, i) => {
+        const card = cards[i];
+        if (!card || card.dataset.id === v.id) return;
+        card.dataset.id = v.id;
+        card.href = `https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}`;
+        $("img", card).src = capa(v.id, i ? "hqdefault" : "maxresdefault");
+        $("strong", card).textContent = v.titulo;
+        $(".info span", card).textContent = v.extra;
+      });
+    };
+    // Nem todo vídeo tem capa grande.
+    $$("img", videos).forEach(img => img.addEventListener("error", () => {
+      const reserva = capa(img.closest(".video").dataset.id, "hqdefault");
+      if (img.src !== reserva) img.src = reserva;
+    }));
+
+    videos.addEventListener("click", e => {
+      const card = e.target.closest(".video");
+      // Aberto direto do arquivo, o player dá erro 153: segue o link para o YouTube.
+      if (!card || e.ctrlKey || e.metaKey || e.shiftKey || location.protocol === "file:") return;
+      e.preventDefault();
+      const f = document.createElement("iframe");
+      f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(card.dataset.id)}?autoplay=1&rel=0`;
+      f.title = $("strong", card).textContent;
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.allowFullscreen = true;
+      f.referrerPolicy = "strict-origin-when-cross-origin";
+      card.replaceWith(f);
+      f.focus();
+    });
+
+    // Procura vídeos novos no máximo uma vez por hora, com um player invisível.
+    const procurar = () => {
+      const caixa = document.createElement("div");
+      caixa.className = "video-busca";
+      caixa.inert = true;
+      caixa.innerHTML = "<div></div>";
+      document.body.append(caixa);
+      const fim = setTimeout(() => caixa.remove(), 20000);
+      window.onYouTubeIframeAPIReady = () => new YT.Player(caixa.firstChild, {
+        host: "https://www.youtube-nocookie.com",
+        playerVars: { listType: "playlist", list: videos.dataset.lista },
+        events: {
+          onReady: async ({ target }) => {
+            const ids = (target.getPlaylist?.() || []).slice(0, cards.length);
+            clearTimeout(fim);
+            caixa.remove();
+            if (!ids.length) return;
+            try {
+              const lista = await Promise.all(ids.map(async id => {
+                const { title } = await carregar(`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=${encodeURIComponent(id)}`);
+                return { id, ...lerTitulo(title) };
+              }));
+              mostrar(lista);
+              localStorage.setItem("videos", JSON.stringify({ origem: videos.dataset.lista, quando: Date.now(), lista }));
+            } catch (erro) { console.error(erro); }
+          }
+        }
+      });
+      const s = document.createElement("script");
+      s.src = "https://www.youtube.com/iframe_api";
+      document.head.append(s);
+    };
+
+    let salvo = null;
+    try { salvo = JSON.parse(localStorage.getItem("videos")); } catch { /* sem armazenamento */ }
+    if (salvo?.origem !== videos.dataset.lista) salvo = null;
+    if (salvo) mostrar(salvo.lista);
+    if (location.protocol !== "file:" && !(salvo && Date.now() - salvo.quando < 3600000)) {
+      new IntersectionObserver((entradas, obs) => {
+        if (!entradas[0].isIntersecting) return;
+        obs.disconnect();
+        setTimeout(procurar, 2000); // depois das capas
+      }).observe(videos);
+    }
+  }
 })();

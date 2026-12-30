@@ -130,9 +130,22 @@ a.card:hover,a.foto:hover{text-decoration:none}
 .pg-ajuda{background:var(--ciano);color:var(--marinho);display:flex;flex-direction:column;justify-content:space-between}
 .pg-ajuda a{text-decoration:underline;text-underline-offset:3px}
 .videos{display:grid;grid-template-columns:874fr 422fr;gap:var(--vao);margin-top:36px}
-.videos iframe{display:block;width:100%;height:100%;aspect-ratio:16/9;border:2px solid var(--azul-claro);border-radius:24px;background:var(--marinho)}
-.videos iframe:first-child{grid-row:span 2}
-.videos iframe:only-child{grid-column:1/-1}
+.videos>*{display:block;width:100%;height:100%;aspect-ratio:16/9;border:2px solid var(--azul-claro);border-radius:24px;background:var(--marinho)}
+.videos>:first-child{grid-row:span 2}
+.video{position:relative;overflow:hidden;color:#fff}
+.video:hover{text-decoration:none}
+.video img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.video:hover img{transform:scale(1.03)}
+.video::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(2,6,26,.92))}
+.video .play{position:absolute;z-index:1;right:24px;top:24px;transition:background .2s}
+.video:not(:first-child) .play{width:56px;height:56px;right:14px;top:14px}
+.video:not(:first-child) .play svg{width:14px;height:17px;margin-left:3px}
+.video:hover .play{background:#fff}
+.video .info{position:absolute;z-index:1;left:28px;right:28px;bottom:22px;display:grid;color:var(--texto-claro)}
+.video:not(:first-child) .info{left:18px;right:18px;bottom:12px;font-size:14px;line-height:22px}
+.video strong{font-weight:400;color:#fff}
+.video:not(:first-child) strong{font-size:19px}
+.video-busca{position:fixed;left:-400px;top:0;width:320px;height:180px;visibility:hidden}
 .play{width:92px;height:92px;border-radius:50%;background:var(--laranja);display:grid;place-items:center;color:var(--marinho)}
 .play svg{width:20px;height:24px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:32px 0}
@@ -265,8 +278,10 @@ a.card:hover,a.foto:hover{text-decoration:none}
   .pg-tabs{margin-top:24px}
   .pg-tabs button{flex:1;padding:0 8px}
   .videos{grid-template-columns:1fr;margin-top:20px}
-  .videos iframe{height:auto;border-radius:16px}
-  .videos iframe:first-child{grid-row:auto}
+  .videos>*{height:auto;border-radius:16px}
+  .video .play{width:56px;height:56px;right:14px;top:14px}.video .play svg{width:14px;height:17px;margin-left:3px}
+  .video .info{left:18px;right:18px;bottom:12px}.video .t3{font-size:22px}
+  .videos>:first-child{grid-row:auto}
   .chips{gap:8px;margin:20px 0 24px}.chips li{font-size:14.5px;line-height:22px;padding:10px 16px}
   .larga{width:100%}
   .maos{display:none}
@@ -305,9 +320,35 @@ a.card:hover,a.foto:hover{text-decoration:none}
 @media (min-width:600px) and (max-width:900px){
   .c4,.pg-lista,.historia-pag,.pg-dia,.pg-dia.largo{grid-template-columns:1fr 1fr}
   .servir{grid-column:1/-1}
-  .videos{grid-template-columns:1fr 1fr}.videos iframe:first-child{grid-column:1/-1}
+  .videos{grid-template-columns:1fr 1fr}.videos>:first-child{grid-column:1/-1}
   .faixa{height:340px}
   .hero.com-foto .card{min-height:540px}
   .album{height:420px}
   .btn,.entre.empilha .btn,.pix .btn,.semana .btn,.larga{width:auto;justify-self:start;align-self:flex-start}
+}
+
+/* Celular: título do vídeo abaixo da capa, para não cobrir o texto dela */
+@media (max-width:599px){
+  .videos>.video{aspect-ratio:auto;background:var(--azul-claro)}
+  .video img{position:static;height:auto;aspect-ratio:16/9}
+  .video::after{display:none}
+  .video .info,.video:not(:first-child) .info{position:static;padding:12px 16px 14px}
+  .video .t3{font-size:19px;line-height:26px}
+}
+
+/* Celular e tablet: sem barra no topo. A foto vai até a borda da tela,
+   o logo fica sobre ela e só o botão do menu acompanha a rolagem. */
+@media (max-width:900px){
+  html{scroll-padding-top:20px}
+  .topo{position:absolute;left:0;right:0;margin:0;padding:12px var(--margem)}
+  .topo::before{display:none}
+  .menu{position:fixed;z-index:1;top:12px;right:var(--margem);box-shadow:0 4px 16px rgba(2,6,26,.45)}
+  .topo.aberto{position:fixed;inset:0;max-height:none;margin:0;align-content:flex-start;border:0;overscroll-behavior:contain}
+  html:has(.topo.aberto){overflow:hidden}
+  main{padding-top:80px}
+  .hero.com-foto{margin:-80px calc(var(--margem)*-1) 0}
+  .hero.com-foto .foto{border:0;border-radius:0}
+  .hero.com-foto .foto::after{background:linear-gradient(rgba(2,6,26,.6),rgba(2,6,26,.05) 140px,rgba(2,6,26,.2) 45%,rgba(2,6,26,.92))}
+  .hero.com-foto .card{border-radius:0;min-height:68vh;min-height:68svh;padding:88px var(--pad) 28px}
+  .hero.inicio .card{min-height:100vh;min-height:100svh}
 }
